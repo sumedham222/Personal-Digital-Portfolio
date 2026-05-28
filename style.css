@@ -1,0 +1,266 @@
+/* ==========================================================================
+   1. Theme Colors & Base Styles (Soft Shades of Pink)
+   ========================================================================== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.7;
+    background-color: #fff0f5; /* Lavender Blush Pink */
+    color: #4a2834;            /* Deep Berry Dark Gray/Brown for legibility */
+    margin: 0;
+    padding: 20px;
+}
+
+/* ==========================================================================
+   2. Navigation Menu
+   ========================================================================== */
+nav {
+    background-color: #d17a96; /* Dusty Rose Pink */
+    padding: 18px;
+    border-radius: 10px;
+    text-align: center;
+    margin-bottom: 35px;
+    box-shadow: 0 4px 10px rgba(209, 122, 150, 0.2);
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    margin: 0 15px;
+    letter-spacing: 0.5px;
+    transition: all 0.2s ease;
+}
+
+nav a:hover {
+    color: #ffe4e1; /* Misty Rose highlight color */
+    text-shadow: 0 0 5px rgba(255, 255, 255, 0.5);
+}
+
+/* ==========================================================================
+   3. Main Container Card
+   ========================================================================== */
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(74, 40, 52, 0.06);
+}
+
+/* Headings Styling */
+h1 {
+    color: #9c4161; /* Deep Magenta/Pink */
+    font-size: 2.2rem;
+    border-bottom: 3px solid #f0a8be; /* Pastel Soft Pink accent bar */
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+h2 {
+    color: #b3597a;
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+}
+
+h3 {
+    color: #9c4161;
+    font-size: 1.25rem;
+    margin-top: 0;
+}
+
+/* Background content block wrapper cards */
+.content-block {
+    background-color: #fff9fa; /* Warm white pink variant */
+    border-left: 4px solid #f0a8be;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 0 12px 12px 0;
+}
+
+/* ==========================================================================
+   4. Side-by-Side Flexbox Positioning System
+   ========================================================================== */
+.split-container {
+    display: flex;
+    align-items: center; /* Vertically center align text and images */
+    gap: 30px;           /* Separation room between text and image columns */
+}
+
+/* Individual flexible column blocks */
+.left-text-block, .right-text-block {
+    flex: 3; /* Allows text side to dynamically occupy more spatial priority */
+}
+
+.left-img-block, .right-img-block {
+    flex: 2; /* Keeps image columns constrained relative to content scale */
+}
+
+/* ==========================================================================
+   5. Image Sizing Rules (Proportional Sizing - No Cropping!)
+   ========================================================================== */
+
+/* Main profile home picture rules */
+.large-profile-img {
+    width: 100%;
+    max-width: 320px;
+    height: auto;       /* Scales naturally based on width */
+    border-radius: 14px;
+    box-shadow: 0 8px 20px rgba(156, 65, 97, 0.15);
+    display: block;
+    margin: 0 auto;
+}
+
+/* Regular inner-page side images framework */
+.side-img {
+    width: 100%;
+    max-width: 280px;
+    height: auto;       /* Scales naturally so no parts are cut off */
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    display: block;
+    margin: 0 auto;
+}
+
+/* Vertical stacks formatting configuration for planning layout */
+.planning-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.plan-artifact-img {
+    width: 100%;
+    max-width: 750px;
+    height: auto;       /* Keeps blueprints structurally accurate */
+    border: 2px dashed #f0a8be;
+    border-radius: 12px;
+    padding: 8px;
+    background: #ffffff;
+    margin: 0 auto 25px auto;
+}
+
+/* ==========================================================================
+   6. Carousel Control Module Styles (Centered & Perfectly Fitted)
+   ========================================================================== */
+.carousel-section {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.carousel-container {
+    /* Magic lines to tightly fit the container around the image */
+    width: fit-content;
+    max-width: 100%;
+    
+    /* Center the entire container block on the page */
+    margin: 20px auto 0 auto; 
+    
+    background: #ffffff;
+    padding: 15px;
+    border: 1px solid #fcdce4;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(156, 65, 97, 0.04);
+    
+    /* Align container contents vertically down the middle */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#carousel-image {
+    width: auto;
+    max-width: 100%;    /* Prevents the image from overflowing the screen */
+    height: auto;       /* Respects natural aspect ratios */
+    max-height: 500px;  /* Prevents overly tall portrait shots from dominating the page */
+    border-radius: 8px;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.carousel-buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    /* Forces the button row to match the exact width of the displayed photo */
+    width: 100%; 
+}
+
+button {
+    flex: 1;
+    background-color: #d17a96;
+    color: #ffffff;
+    border: none;
+    padding: 12px 20px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.15s ease-in-out;
+}
+
+button:hover {
+    background-color: #b3597a;
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+/* Responsive configurations for small smart device layouts */
+@media (max-width: 680px) {
+    .split-container {
+        flex-direction: column !important; /* Stack items vertically if screen gets too narrow */
+    }
+}
+
+/* ==========================================================================
+   7. Floating Theme Button (Pinned to Bottom-Left of Window)
+   ========================================================================== */
+#theme-toggle-btn {
+    position: fixed;   /* Pins the button relative to the browser window */
+    bottom: 20px;      /* 20 pixels up from the bottom edge */
+    left: 20px;        /* 20 pixels in from the left edge */
+    
+    /* Make sure it sits on top of all other elements */
+    z-index: 1000;     
+    
+    /* Give it a distinct style so it stands out nicely from the background */
+    background-color: #d17a96;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+    padding: 10px 15px;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 30px; /* Gives it a modern, rounded pill shape */
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    transition: all 0.2s ease-in-out;
+}
+
+/* Hover effect just for the theme button */
+#theme-toggle-btn:hover {
+    background-color: #b3597a;
+    transform: translateY(-2px); /* Slight float up animation when hovered */
+}
+
+/* ==========================================================================
+   8. Dark Theme Overrides
+   ========================================================================== */
+body.dark-theme {
+    background-color: #4a2834; 
+    color: #fff0f5;            
+}
+body.dark-theme main {
+    background-color: #5c3543; 
+    color: #fff0f5;
+}
+body.dark-theme .content-block {
+    background-color: #6e4252;
+}
+/* Changes the button border color dynamically in dark mode */
+body.dark-theme #theme-toggle-btn {
+    background-color: #fff0f5;
+    color: #4a2834;
+    border-color: #6e4252;
+}

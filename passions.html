@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Passions and Extracurriculars - Sumedha Mishra</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">Home</a> | 
+        <a href="academics.html">Academics</a> | 
+        <a href="passions.html">Passions</a> | 
+        <a href="planning.html">Planning</a>
+    </nav>
+
+    <main>
+        <h1>Passions and Extracurriculars</h1>
+
+        <section class="split-container content-block">
+            <div class="left-text-block">
+                <h3>Music and Flute</h3>
+                <p>
+                    I play the flute, which challenges me to focus on technique, breath control, 
+                    and beautiful melodies. Playing music allows me to clear my head and explore 
+                    creative expressions through sound!
+                </p>
+            </div>
+            <div class="right-img-block">
+                <img src="images/flute.jpg" alt="Flute" class="side-img">
+            </div>
+        </section>
+
+        <section class="split-container content-block">
+            <div class="left-img-block">
+                <img src="images/dance.jpg" alt="Garba Dance" class="side-img">
+            </div>
+            <div class="right-text-block">
+                <h3>Dance and Culture</h3>
+                <p>
+                    I love to dance, including Kathak and Garba! I have been dancing for 11 years, 
+                    and it's an incredible way to stay active, express emotion, and celebrate vibrant rhythms
+                    and cultural traditions with energy.
+                </p>
+            </div>
+        </section>
+
+        <section class="split-container content-block">
+            <div class="left-text-block">
+                <h3>Athletics and Down Time</h3>
+                <p>
+                    I also run track for Rancho Bernardo High School, where I compete in every sprint event
+                    such as the 100m, 200m, 400m, and 4x400m. 
+                </p>
+                <p>
+                    To completely unwind, my absolute favorite place to be is the beach, and my favorite beach is 
+                    Solana Beach. I love soaking up the sun, listening to music, and doing photoshoots on the shore
+                    with my friends.
+                </p>
+            </div>
+            <div class="right-img-block">
+                <img src="images/solana_beach.jpeg" alt="Solana Beach" class="side-img">
+            </div>
+        </section>
+
+        <section class="content-block carousel-section">
+            <h3>My Photo Gallery</h3>
+            <div class="carousel-container">
+                <img id="carousel-image" src="images/solo.png" alt="Sumedha's Gallery">
+                <div class="carousel-buttons">
+                    <button onclick="prevImage()">◀ Previous</button>
+                    <button onclick="nextImage()">Next ▶</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        
+        const myImages = [
+            "images/solo.png",
+            "images/rbhs_track.jpg",
+            "images/dance2.jpg",
+            "images/flute3.png",
+            "images/on_blocks.png",
+            "images/sunset.JPG",
+            "images/dnhs_track.png",
+            "images/beach.png"
+        ]
+
+        let currentIndex = 0;
+
+        function nextImage() {
+            currentIndex = currentIndex + 1;
+            // Loops back to index 0 when reaching the end
+            if (currentIndex >= myImages.length) {
+                currentIndex = 0;
+            }
+            document.getElementById("carousel-image").src = myImages[currentIndex];
+        }
+
+        function prevImage() {
+            currentIndex = currentIndex - 1;
+            // Loops to the last image if going below 0
+            if (currentIndex < 0) {
+                currentIndex = myImages.length - 1;
+            }
+            document.getElementById("carousel-image").src = myImages[currentIndex];
+        }
+    </script>
+
+<button id="theme-toggle-btn" onclick="toggleTheme()">🌓 Switch Theme</button>
+
+    <script>
+      function toggleTheme() {
+          document.body.classList.toggle("dark-theme");
+      }
+    </script>
+</body>
+</html>
+
+</body>
+</html>
